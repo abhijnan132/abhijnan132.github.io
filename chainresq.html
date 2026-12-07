@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChainResQ | Abhijnan Hegde</title>
+  <meta name="description" content="ChainResQ — an off-grid emergency communication and dynamic SOS triage platform prototype by Abhijnan Hegde.">
+  <meta property="og:title" content="ChainResQ | Abhijnan Hegde">
+  <meta property="og:description" content="Off-grid emergency communication and dynamic SOS triage platform prototype.">
+  <script src="/static/js/theme.js"></script>
+  <link rel="stylesheet" href="/static/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/vendor/fontawesome/css/fontawesome.min.css">
+  <link rel="stylesheet" href="/static/vendor/fontawesome/css/solid.min.css">
+  <link rel="stylesheet" href="/static/css/site.css">
+  <script defer src="/static/js/site.js"></script>
+  <style>
+    .project-hero{padding:54px 0 48px}.project-hero h1{font:400 clamp(48px,7vw,82px)/1 Georgia,serif;letter-spacing:-.06em;margin:12px 0 18px}.project-hero h1 em{color:var(--accent);font-style:normal}.project-hero .lede{max-width:72ch}
+    .project-visual{display:block;width:100%;border:1px solid var(--line);border-radius:var(--radius);margin:24px 0 0}
+    .project-details{padding-block:52px}.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.feature-grid .skill{height:100%}
+    .stack-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.stack-list span{border:1px solid var(--line);border-radius:4px;padding:6px 10px;font:12px/1.4 ui-monospace,monospace;background:var(--card)}
+    .notice-prototype{border-left:4px solid var(--accent);background:var(--card);padding:16px 18px;margin:24px 0;color:var(--muted)}
+    @media(max-width:680px){.feature-grid{grid-template-columns:1fr}.project-hero{padding-top:36px}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap navrow">
+    <a href="/" class="brand"><b aria-hidden="true">⌁</b> Abhijnan Hegde</a>
+    <button class="mobile-menu" type="button" aria-expanded="false" aria-controls="menu">Menu ☰</button>
+    <nav id="menu" aria-label="Main navigation">
+      <a href="/#projects">Projects</a><a href="/#about">About</a><a href="/#skills">Skills</a><a href="/#resume">Résumé</a>
+    </nav>
+    <button class="theme" aria-label="Switch color theme" title="Switch color theme">◐</button>
+  </div></header>
+  <main id="main">
+    <section class="wrap project-hero">
+      <p class="eyebrow"><i></i> Featured project · Emergency technology</p>
+      <h1>ChainResQ<em>.</em></h1>
+      <p class="lede">Off-Grid Emergency Communication and Dynamic SOS Triage Platform</p>
+      <p class="reading">A full-stack academic prototype that brings SOS reporting, incident prioritization, offline-first communication concepts, disaster mapping and response coordination into one dashboard.</p>
+      <div class="actions">
+        <a class="button primary" href="/#projects">← Back to projects</a>
+        <a class="button" href="#features">Explore features ↓</a>
+      </div>
+      <img class="project-visual" src="/static/img/chainresq-preview.svg" alt="Illustrative ChainResQ emergency response dashboard preview">
+      <p class="eyebrow" style="margin-top:10px">Illustrative interface preview · synthetic demonstration data</p>
+    </section>
+    <section class="band project-details" id="features">
+      <div class="wrap">
+        <p class="eyebrow"><i></i> What it does</p>
+        <h2>Core <em>features.</em></h2>
+        <div class="feature-grid">
+          <article class="skill"><i class="fa-solid fa-tower-broadcast" aria-hidden="true"></i><h3>Offline-first SOS</h3><p>Capture SOS reports with an IndexedDB offline fallback and synchronize when connectivity returns.</p></article>
+          <article class="skill"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i><h3>Dynamic triage</h3><p>Prioritize incoming incidents using configurable scoring and incident status management.</p></article>
+          <article class="skill"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i><h3>Disaster mapping</h3><p>Visualize incidents, safe zones and routes using Leaflet with OpenStreetMap.</p></article>
+          <article class="skill"><i class="fa-solid fa-network-wired" aria-hidden="true"></i><h3>Mesh relay simulation</h3><p>Demonstrate a five-device store-and-forward relay flow for offline communication concepts.</p></article>
+          <article class="skill"><i class="fa-solid fa-people-group" aria-hidden="true"></i><h3>Crowd verification</h3><p>Allow reports to be confirmed or contradicted and classify incident verification status.</p></article>
+          <article class="skill"><i class="fa-solid fa-route" aria-hidden="true"></i><h3>Safe zones & routing</h3><p>Model safe zones, road blockages and evacuation paths with Dijkstra-based routing.</p></article>
+          <article class="skill"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i><h3>Risk prediction</h3><p>Combine rule-based risk assessment with an optional Random Forest machine-learning service.</p></article>
+          <article class="skill"><i class="fa-solid fa-chart-line" aria-hidden="true"></i><h3>Response analytics</h3><p>Summarize incident trends, categories and response-time indicators in dashboard charts.</p></article>
+          <article class="skill"><i class="fa-solid fa-users" aria-hidden="true"></i><h3>Responder management</h3><p>Track responder teams, availability and assignment status.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap project-details">
+      <p class="eyebrow"><i></i> Built with</p>
+      <h2>Technology <em>stack.</em></h2>
+      <div class="stack-list">
+        <span>React 18</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS v4</span><span>Node.js</span><span>Express</span><span>SQLite (sql.js)</span><span>IndexedDB</span><span>PWA Service Worker</span><span>Leaflet</span><span>OpenStreetMap</span><span>Recharts</span><span>Python</span><span>Flask</span><span>scikit-learn</span>
+      </div>
+      <div class="notice-prototype"><strong>Academic prototype disclaimer:</strong> Demonstration data is synthetic and fictional. The mesh relay is simulated. This project does not contact real emergency services and must not be used for actual emergencies.</div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>Abhijnan Hegde</span><a href="/#projects">Back to portfolio ↑</a></div></footer>
+</body>
+</html>
