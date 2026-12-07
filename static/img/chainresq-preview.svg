@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">ChainResQ emergency response dashboard concept</title>
+<desc id="desc">Illustrative dark dashboard with emergency metrics, a map, incident queue and response status cards.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b31"/><stop offset="1" stop-color="#172b49"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#40d7c1"/><stop offset="1" stop-color="#4b91ff"/></linearGradient>
+</defs>
+<rect width="1200" height="620" fill="#e9eef4"/>
+<rect x="24" y="24" width="1152" height="572" rx="24" fill="url(#bg)"/>
+<rect x="24" y="24" width="220" height="572" rx="24" fill="#0b1426"/>
+<path d="M220 24h24v572h-24" fill="#0b1426"/>
+<circle cx="65" cy="70" r="20" fill="url(#accent)"/>
+<path d="M57 70h16M65 62v16" stroke="#07172a" stroke-width="4" stroke-linecap="round"/>
+<text x="96" y="76" fill="#f4f8ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">ChainResQ</text>
+<text x="48" y="132" fill="#73849f" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">RESPONSE CENTER</text>
+<g fill="#aebbd0" font-family="Arial,sans-serif" font-size="17">
+<text x="66" y="184">▦  Dashboard</text><text x="66" y="232">⌖  Disaster map</text><text x="66" y="280">◎  SOS incidents</text><text x="66" y="328">⇄  Offline relay</text><text x="66" y="376">✓  Verification</text><text x="66" y="424">⌂  Safe zones</text>
+</g>
+<rect x="44" y="154" width="170" height="44" rx="10" fill="#1d3657"/>
+<rect x="270" y="54" width="870" height="48" rx="12" fill="#1a2c48"/>
+<text x="296" y="85" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="20" font-weight="700">Emergency overview</text>
+<circle cx="1090" cy="78" r="7" fill="#42d6b5"/><text x="1108" y="84" fill="#9fb0c8" font-family="Arial,sans-serif" font-size="13">SYSTEM ONLINE</text>
+<g>
+<rect x="270" y="124" width="202" height="104" rx="14" fill="#203653"/><rect x="488" y="124" width="202" height="104" rx="14" fill="#203653"/><rect x="706" y="124" width="202" height="104" rx="14" fill="#203653"/><rect x="924" y="124" width="216" height="104" rx="14" fill="#203653"/>
+<g fill="#9eafc6" font-family="Arial,sans-serif" font-size="14"><text x="292" y="155">ACTIVE INCIDENTS</text><text x="510" y="155">HIGH PRIORITY</text><text x="728" y="155">SAFE ZONES</text><text x="946" y="155">RESPONDERS</text></g>
+<g fill="#f7fbff" font-family="Arial,sans-serif" font-size="34" font-weight="700"><text x="292" y="202">24</text><text x="510" y="202">06</text><text x="728" y="202">08</text><text x="946" y="202">17</text></g>
+</g>
+<rect x="270" y="250" width="548" height="304" rx="14" fill="#203653"/>
+<text x="294" y="284" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Incident map</text>
+<rect x="294" y="304" width="500" height="224" rx="10" fill="#172b43"/>
+<path d="M300 470L390 395 470 426 548 345 630 370 700 316 790 340M300 350L390 405 470 330 555 455 645 415 735 500M345 520L430 470 510 492 590 440 670 470 780 410" fill="none" stroke="#385b78" stroke-width="9" stroke-linecap="round"/>
+<path d="M300 470L390 395 470 426 548 345 630 370 700 316 790 340" fill="none" stroke="#4d91b9" stroke-width="3" stroke-linecap="round"/>
+<g><circle cx="390" cy="395" r="11" fill="#ff6b6b" stroke="#fff" stroke-width="3"/><circle cx="548" cy="345" r="11" fill="#ffbf5b" stroke="#fff" stroke-width="3"/><circle cx="645" cy="415" r="11" fill="#42d6b5" stroke="#fff" stroke-width="3"/><circle cx="735" cy="500" r="11" fill="#42d6b5" stroke="#fff" stroke-width="3"/></g>
+<rect x="838" y="250" width="302" height="304" rx="14" fill="#203653"/>
+<text x="862" y="284" fill="#f3f7ff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Priority queue</text>
+<g font-family="Arial,sans-serif">
+<rect x="858" y="304" width="262" height="66" rx="9" fill="#2b405d"/><circle cx="880" cy="337" r="7" fill="#ff6b6b"/><text x="900" y="332" fill="#f3f7ff" font-size="15" font-weight="700">Medical assistance</text><text x="900" y="352" fill="#a8b7ca" font-size="12">High priority · New report</text>
+<rect x="858" y="382" width="262" height="66" rx="9" fill="#2b405d"/><circle cx="880" cy="415" r="7" fill="#ffbf5b"/><text x="900" y="410" fill="#f3f7ff" font-size="15" font-weight="700">Road obstruction</text><text x="900" y="430" fill="#a8b7ca" font-size="12">Medium priority · Verified</text>
+<rect x="858" y="460" width="262" height="66" rx="9" fill="#2b405d"/><circle cx="880" cy="493" r="7" fill="#42d6b5"/><text x="900" y="488" fill="#f3f7ff" font-size="15" font-weight="700">Safe-zone update</text><text x="900" y="508" fill="#a8b7ca" font-size="12">Low priority · Monitoring</text>
+</g>
+<text x="270" y="578" fill="#91a5bf" font-family="Arial,sans-serif" font-size="12">ILLUSTRATIVE PROJECT PREVIEW · SYNTHETIC DEMONSTRATION DATA</text>
+</svg>
