@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task Manager · interactive preview</title>
+    <link rel="stylesheet" href="demo.css" />
+    <script defer src="demo.js"></script>
+  </head>
+  <body class="tasks">
+    <div class="window">
+      <div class="bar">Task Manager<span>Sample workspace</span></div>
+      <main>
+        <h1>My tasks</h1>
+        <ul aria-label="My tasks"></ul>
+        <form>
+          <input
+            aria-label="Task title"
+            placeholder="Task title"
+            required
+            maxlength="80"
+          /><button>Add</button>
+        </form>
+      </main>
+    </div>
+    <footer>
+      Interactive sample · changes last until you reload.
+      <a href="/#projects">Return to portfolio</a>
+    </footer>
+  </body>
+</html>
