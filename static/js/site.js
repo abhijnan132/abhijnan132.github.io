@@ -45,3 +45,30 @@ document.querySelector(".pdf")?.addEventListener("toggle", (event) => {
   if (event.target.open && !frame.hasAttribute("src"))
     frame.src = frame.dataset.src;
 });
+
+const demoPanel = document.querySelector("#project-demo");
+const demoTitle = document.querySelector("#project-demo-title");
+const demoFrame = document.querySelector("#project-demo-frame");
+const demoFull = document.querySelector("#project-demo-full");
+let activeDemo;
+
+document.querySelectorAll(".demo-launch").forEach((link) => {
+  link.addEventListener("click", (event) => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    activeDemo = link;
+    const name = link.dataset.demo;
+    demoTitle.textContent = name;
+    demoFrame.title = name + " interactive demo";
+    if (demoFrame.src !== link.href) demoFrame.src = link.href;
+    demoFull.href = link.href;
+    demoPanel.hidden = false;
+    demoTitle.focus({preventScroll: true});
+    demoPanel.scrollIntoView({block: "start"});
+  });
+});
+
+document.querySelector("#project-demo-close").addEventListener("click", () => {
+  demoPanel.hidden = true;
+  activeDemo?.focus();
+});

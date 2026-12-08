@@ -1,0 +1,60 @@
+.project-sample form {
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-block: 16px;
+}
+.project-sample form label {
+  display: grid;
+  gap: 4px;
+}
+.project-sample input,
+.project-sample select,
+.project-sample button {
+  min-height: 42px;
+  font-size: 1rem;
+}
+.project-sample input[type="checkbox"] {
+  min-height: auto;
+}
+.project-sample button[type="submit"] {
+  background: #203c33;
+  color: white;
+}
+.project-sample li {
+  flex-wrap: wrap;
+}
+.project-sample [role="status"] {
+  min-height: 1.5em;
+}
+.weather-sample {
+  background: #dce9f5;
+  color: #1d354e;
+}
+.weather-sample .bar,
+.weather-sample button[type="submit"] {
+  background: #24476c;
+}
+.weather-sample summary {
+  cursor: pointer;
+  font-weight: 600;
+  margin-block: 12px;
+}
+.conditions {
+  font-size: 1.35rem;
+}
+.project-sample [hidden] {
+  display: none;
+}
+.record details {
+  flex-basis: 100%;
+}
+.record summary {
+  cursor: pointer;
+}
+.live-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}

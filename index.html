@@ -110,7 +110,7 @@
             <div class="social">
               
               
-                <a href="/static/demos/tracker.html">Interactive preview ↗</a>
+                <a class="demo-launch" href="/static/demos/tracker.html" data-demo="Placement Tracker" aria-controls="project-demo">Try Placement Tracker here</a>
               
             </div>
           </div>
@@ -136,7 +136,7 @@
             <div class="social">
               
               
-                <a href="/static/demos/tasks.html">Interactive preview ↗</a>
+                <a class="demo-launch" href="/static/demos/tasks.html" data-demo="Task Manager" aria-controls="project-demo">Try Task Manager here</a>
               
             </div>
           </div>
@@ -150,7 +150,7 @@
             <div class="pills">
               <span>React</span><span>TypeScript</span><span>Node.js</span><span>Express</span><span>SQLite</span><span>IndexedDB</span><span>Leaflet</span><span>Python</span><span>scikit-learn</span>
             </div>
-            <div class="social">
+            <div class="social"><a class="demo-launch" href="/static/demos/chainresq.html" data-demo="ChainResQ" aria-controls="project-demo">Try ChainResQ here</a>
               <a href="/chainresq.html">Project details ↗</a>
               <a href="https://github.com/abhijnan132">GitHub profile ↗</a>
             </div>
@@ -165,11 +165,21 @@
             <div class="pills">
               <span>Python</span><span>Flask</span><span>Jinja2</span><span>JavaScript</span><span>Bootstrap 5</span><span>Open-Meteo API</span>
             </div>
-            <div class="social"><a href="/static/img/weather-atlas.webp">View forecast screenshot ↗</a></div>
+            <div class="social"><a class="demo-launch" href="/static/demos/weather-atlas.html" data-demo="Weather Atlas" aria-controls="project-demo">Try Weather Atlas here</a> <a href="/static/img/weather-atlas.webp">View forecast screenshot ↗</a></div>
           </div>
         </article>
       
     </div>
+    <section class="project-demo" id="project-demo" aria-labelledby="project-demo-title" hidden>
+      <div class="project-demo-header">
+        <h3 id="project-demo-title" tabindex="-1">Project demo</h3>
+        <div class="social">
+          <a id="project-demo-full" target="_blank" rel="noopener">Open in a new tab</a>
+          <button id="project-demo-close" type="button">Close demo</button>
+        </div>
+      </div>
+      <iframe id="project-demo-frame" title="Project demo"></iframe>
+    </section>
   </div>
 </section>
 <section id="about" class="wrap split">

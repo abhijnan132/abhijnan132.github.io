@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather Atlas | Browser demo</title>
+  <link rel="stylesheet" href="demo.css">
+  <link rel="stylesheet" href="project-samples.css">
+  <script defer src="weather-atlas.js"></script>
+</head>
+<body class="project-sample weather-sample">
+  <div class="window">
+    <header class="bar">Weather Atlas · Browser demo</header>
+    <main>
+      <h1>Explore a forecast</h1>
+      <p>Search for any city for a live forecast, or try a sample when the service is unavailable.</p>
+      <form id="search" role="search">
+        <label>City<input id="query" type="search" required placeholder="Enter a city" maxlength="60"></label>
+        <button type="submit">Search</button>
+        <label>Units<select id="units"><option value="C">°C</option><option value="F">°F</option></select></label>
+      </form>
+      <label id="matches-label" hidden>Choose a city<select id="matches"></select></label>
+      <div class="live-controls"><button type="button" id="retry">Reload live forecast</button><button type="button" id="sample">Show sample forecast</button></div>
+      <p id="message" role="status"></p>
+      <h2 id="city"></h2>
+      <p id="source-label"></p>
+      <p id="conditions" class="conditions"></p>
+      <details open><summary>Hourly outlook</summary><ul id="hours"></ul></details>
+      <details open><summary>Seven-day outlook</summary><ul id="days"></ul></details>
+    </main>
+  </div>
+  <footer>Live weather data by <a href="https://open-meteo.com/">Open-Meteo</a> · <a href="/#projects" target="_top">Return to portfolio</a></footer>
+</body>
+</html>

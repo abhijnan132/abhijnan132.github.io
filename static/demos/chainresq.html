@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChainResQ | Interactive sample</title>
+  <link rel="stylesheet" href="demo.css">
+  <link rel="stylesheet" href="project-samples.css">
+  <script defer src="chainresq.js"></script>
+</head>
+<body class="project-sample">
+  <div class="window">
+    <header class="bar">ChainResQ · Interactive sample</header>
+    <main>
+      <h1>SOS triage</h1>
+      <p>Practice with fictional incidents. This simulation does not send alerts or contact responders. Sample reports are saved in this browser.</p>
+      <label class="toggle"><input id="offline" type="checkbox"> Simulate offline mode</label>
+      <form id="report">
+        <label>Incident type<select name="type"><option>Landslide</option><option>Flood</option><option>Road blockage</option></select></label>
+        <label>Severity<select name="severity"><option>High</option><option>Critical</option><option>Medium</option></select></label>
+        <button type="submit">Submit sample SOS</button>
+      </form>
+      <p id="activity" role="status"></p>
+      <h2>Triage queue</h2>
+      <ul id="incidents" aria-label="Sample incidents"></ul>
+      <button id="reset" type="button">Reset sample</button>
+    </main>
+  </div>
+  <footer><a href="/#projects" target="_top">Return to portfolio</a></footer>
+</body>
+</html>

@@ -1,31 +1,35 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Placement Tracker · interactive preview</title>
-    <link rel="stylesheet" href="demo.css" />
-    <script defer src="demo.js"></script>
-  </head>
-  <body class="tracker">
-    <div class="window">
-      <div class="bar">Placement Tracker<span>Sample workspace</span></div>
-      <main>
-        <h1>Application pipeline</h1>
-        <ul aria-label="Application pipeline"></ul>
-        <form>
-          <input
-            aria-label="Company or role"
-            placeholder="Company or role"
-            required
-            maxlength="80"
-          /><button>Add</button>
-        </form>
-      </main>
-    </div>
-    <footer>
-      Interactive sample · changes last until you reload.
-      <a href="/#projects">Return to portfolio</a>
-    </footer>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Placement Tracker</title>
+  <link rel="stylesheet" href="demo.css">
+  <link rel="stylesheet" href="project-samples.css">
+  <script defer src="demo.js"></script>
+</head>
+<body class="tracker project-sample">
+  <div class="window">
+    <header class="bar">Placement Tracker · Browser demo</header>
+    <main>
+      <h1>Application dashboard</h1>
+      <p>Your changes are saved in this browser when local storage is available.</p>
+      <form id="editor">
+        <label>Company<input name="company" required maxlength="100"></label>
+        <label>Role<input name="title" required maxlength="100"></label>
+        <label>Job link<input name="link" type="url" maxlength="500"></label>
+        <label>Application date<input name="due" type="date" required></label>
+        <label>Status<select name="status"><option>Saved</option><option>Applied</option><option>Assessment</option><option>Interview</option><option>Offer</option><option>Rejected</option></select></label>
+        <button type="submit" id="save">Add application</button>
+        <button type="button" id="cancel" hidden>Cancel edit</button>
+      </form>
+      <p id="activity" role="status"></p>
+      <label>Status filter<select id="filter"><option value="">All statuses</option><option>Saved</option><option>Applied</option><option>Assessment</option><option>Interview</option><option>Offer</option><option>Rejected</option></select></label>
+      <label>Company filter<input id="company-filter" type="search"></label>
+      <ul id="records" aria-label="Application dashboard"></ul>
+    <section id="next-actions"></section>
+    </main>
+  </div>
+  <footer><a href="/#projects" target="_top">Return to portfolio</a></footer>
+</body>
 </html>

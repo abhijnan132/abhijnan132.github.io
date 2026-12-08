@@ -626,3 +626,39 @@ body {
     transition: none !important;
   }
 }
+
+.project-demo {
+  margin-top: 26px;
+  scroll-margin-top: 6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  overflow: hidden;
+}
+.project-demo-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+}
+.project-demo-header h3 {
+  margin: 0;
+}
+.project-demo-header button {
+  padding: 6px 10px;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.project-demo iframe {
+  display: block;
+  width: 100%;
+  height: min(74vh, 760px);
+  min-height: 400px;
+  border: 0;
+}
