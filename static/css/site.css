@@ -628,6 +628,8 @@ body {
 }
 
 .project-demo {
+  width: calc(100vw - 24px);
+  margin-inline-start: calc(50% - 50vw + 12px);
   margin-top: 26px;
   scroll-margin-top: 6rem;
   border: 1px solid var(--line);
@@ -658,7 +660,8 @@ body {
 .project-demo iframe {
   display: block;
   width: 100%;
-  height: min(74vh, 760px);
+  height: 90vh;
+  height: 90dvh;
   min-height: 400px;
   border: 0;
 }
