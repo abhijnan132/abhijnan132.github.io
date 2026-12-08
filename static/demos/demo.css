@@ -10,14 +10,14 @@ body {
     16px/1.5 "Segoe UI",
     Arial,
     sans-serif;
-  padding: 5% 8%;
+  padding: clamp(8px, 1.5vw, 24px);
 }
 body.tasks {
   background: #ded7eb;
   color: #362b4d;
 }
 .window {
-  max-width: 850px;
+  max-width: 1600px;
   margin: auto;
   background: #fbfaf6;
   border-radius: 12px;
@@ -91,13 +91,13 @@ a {
   font-size: 13px;
 }
 footer {
-  max-width: 850px;
+  max-width: 1600px;
   margin: 12px auto;
   font-size: 13px;
 }
 @media (max-width: 520px) {
   body {
-    padding: 16px;
+    padding: 6px;
   }
   main {
     padding: 20px;
